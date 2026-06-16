@@ -1,0 +1,10 @@
+title       = "dangdang"
+baseURL     = "https://dangdang-cli.tamnd.com/"
+description = "Dangdang books and retail CLI"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/dangdang-cli"
